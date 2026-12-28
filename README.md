@@ -348,6 +348,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 
 ### Lifestyle & Entertainment
 - [ai-divination-skills](./plugins/ai-divination-skills)
+- [hoard-wyrm](https://github.com/williamblakedev/claude-code-statusline-dragon) - A pixel-art dragon above the prompt that acts out what Claude Code is doing, grows as tool calls succeed and has its own lair pane
 
 ### Security, Compliance, & Legal
 - [ai-ethics-governance-specialist](./plugins/ai-ethics-governance-specialist)
